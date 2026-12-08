@@ -5,12 +5,6 @@
   <p>
     <img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,tailwind,docker,git&theme=dark" alt="Tech Stack" />
   </p>
-
-  <p>
-    <a href="mailto:noahtan915@gmail.com">
-      <img src="https://img.shields.io/badge/Get_In_Touch-noahtan915%40gmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-    </a>
-  </p>
 </div>
 
 ---
